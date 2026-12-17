@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Baristas - Para Picar</title>
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+	<header>
+		<div class="container-hero">
+			<div class="container hero">
+				<div class="customer-support">
+					<i class="fa-solid fa-headset"></i>
+					<div class="content-customer-support">
+						<span class="text">Soporte al cliente</span>
+						<span class="number">123-456-7890</span>
+					</div>
+				</div>
+				<div class="container-logo">
+					<i class="fa-solid fa-mug-hot"></i>
+					<h1 class="logo"><a href="index.html">Baristas</a></h1>
+				</div>
+				<div class="container-user">
+					<i class="fa-solid fa-user"></i>
+					<button type="button" class="btn-open-cart" id="btnOpenCart">
+						<i class="fa-solid fa-basket-shopping"></i>
+						<div class="content-shopping-cart">
+							<span class="text">Pedido</span>
+							<span class="number" id="cartCount">(0)</span>
+						</div>
+					</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="container-navbar">
+			<nav class="navbar container">
+				<button type="button" class="btn-menu-mobile" id="btnMenuMobile" aria-label="Abrir menú">
+					<i class="fa-solid fa-bars"></i>
+				</button>
+				<ul class="menu" id="mainMenu">
+					<li><a href="index.html">Inicio</a></li>
+					<li><a href="para-picar.html" class="active-link">Para Picar</a></li>
+					<li><a href="algo-caliente.html">Algo Caliente</a></li>
+					<li><a href="bebidas-frias.html">Bebidas Frías</a></li>
+					<li><a href="elixir.html">Elixir</a></li>
+					<li><a href="pedidos.html">Pedidos</a></li>
+				</ul>
+				<form class="search-form" id="searchForm">
+					<input type="search" id="searchInput" placeholder="Buscar en Para Picar..." />
+					<button type="submit" class="btn-search"><i class="fa-solid fa-magnifying-glass"></i></button>
+				</form>
+			</nav>
+		</div>
+	</header>
+
+	<section class="page-header">
+		<div class="container">
+			<a href="index.html" class="btn-back"><i class="fa-solid fa-arrow-left"></i> Volver al Inicio</a>
+			<h1>PARA PICAR</h1>
+			<p>Desayunos, salados, algo dulce y masitas recién horneadas</p>
+		</div>
+	</section>
+
+	<main class="main-content">
+		<section class="container menu-section">
+			<h2 class="heading-1">Desayunos</h2>
+			<div class="container-products">
+				<div class="card-product" data-name="D. Americano">
+					<div class="container-img">
+						<img src="img/d-americano.jpg" alt="D. Americano" />
+						<span class="discount">Huevos, tocino, tostadas, bebida caliente y jugo</span>
+					</div>
+					<div class="content-card-product">
+						<h3>D. Americano</h3>
+						<button type="button" class="add-cart" data-id="picar-d-americano" data-name="D. Americano" data-price="57"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">57 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="D. Boliviano">
+					<div class="container-img">
+						<img src="img/d-boliviano.jpg" alt="D. Boliviano" />
+						<span class="discount">Queso criollo, marraqueta, café o té, mermelada y mantequilla</span>
+					</div>
+					<div class="content-card-product">
+						<h3>D. Boliviano</h3>
+						<button type="button" class="add-cart" data-id="picar-d-boliviano" data-name="D. Boliviano" data-price="27"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">27 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="D. Clásico">
+					<div class="container-img">
+						<img src="img/d-clasico.jpg" alt="D. Clásico" />
+						<span class="discount">Café o té, croissant y zumo de naranja</span>
+					</div>
+					<div class="content-card-product">
+						<h3>D. Clásico</h3>
+						<button type="button" class="add-cart" data-id="picar-d-clasico" data-name="D. Clásico" data-price="30"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">30 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Omelet Jamón y Queso">
+					<div class="container-img">
+						<img src="img/omelet-jamon-queso.jpg" alt="Omelet Jamón y Queso" />
+						<span class="discount">Con tostadas y tomates confitados</span>
+					</div>
+					<div class="content-card-product">
+						<h3>Omelet Jamón y Queso</h3>
+						<button type="button" class="add-cart" data-id="picar-omelet" data-name="Omelet Jamón y Queso" data-price="25"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">25 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="D. Avocado">
+					<div class="container-img">
+						<img src="img/d-avocado.jpg" alt="D. Avocado" />
+						<span class="discount">Huevos pochados, palta, sésamo, tostadas, café o jugo</span>
+					</div>
+					<div class="content-card-product">
+						<h3>D. Avocado</h3>
+						<button type="button" class="add-cart" data-id="picar-d-avocado" data-name="D. Avocado" data-price="57"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">57 BS</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="container menu-section">
+			<h2 class="heading-1">Salado..</h2>
+			<div class="container-products">
+				<div class="card-product" data-name="S. Jamón y Queso">
+					<div class="container-img">
+						<img src="img/s-jamon-queso.jpg" alt="S. Jamón y Queso" />
+					</div>
+					<div class="content-card-product">
+						<h3>S. Jamón y Queso</h3>
+						<button type="button" class="add-cart" data-id="picar-s-jamon" data-name="S. Jamón y Queso" data-price="24"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">24 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="S. Palta">
+					<div class="container-img">
+						<img src="img/s-palta.jpg" alt="S. Palta" />
+						<span class="discount">Marraqueta o sarnita, queso criollo, palta, tomate y quirquiña</span>
+					</div>
+					<div class="content-card-product">
+						<h3>S. Palta</h3>
+						<button type="button" class="add-cart" data-id="picar-s-palta" data-name="S. Palta" data-price="27"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">27 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="S. Croissant de Jamón y Queso">
+					<div class="container-img">
+						<img src="img/s-croissant-jamon.jpg" alt="S. Croissant de Jamón y Queso" />
+					</div>
+					<div class="content-card-product">
+						<h3>S. Croissant de Jamón y Queso</h3>
+						<button type="button" class="add-cart" data-id="picar-s-croisan" data-name="S. Croissant de Jamón y Queso" data-price="26"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">26 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Porción de Papas">
+					<div class="container-img">
+						<img src="img/porcion-papas.jpg" alt="Porción de Papas" />
+					</div>
+					<div class="content-card-product">
+						<h3>Porción de Papas</h3>
+						<button type="button" class="add-cart" data-id="picar-papas" data-name="Porción de Papas" data-price="15"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">15 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="S. Croissant Jamón o Tocino">
+					<div class="container-img">
+						<img src="img/s-croissant-tocino.jpg" alt="S. Croissant Jamón o Tocino" />
+						<span class="discount">Tocino o jamón, lechuga, tomate, huevo y queso gratinado</span>
+					</div>
+					<div class="content-card-product">
+						<h3>S. Croissant Jamón o Tocino</h3>
+						<button type="button" class="add-cart" data-id="picar-s-croisan-tocino" data-name="S. Croissant Jamón o Tocino" data-price="30"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">30 BS</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="container menu-section">
+			<h2 class="heading-1">Algo Dulce?...</h2>
+			<div class="container-products">
+				<div class="card-product" data-name="Cheesecake de Temporada">
+					<div class="container-img">
+						<img src="img/cheesecake.jpg" alt="Cheesecake de Temporada" />
+						<span class="discount">Consultar sabores</span>
+					</div>
+					<div class="content-card-product">
+						<h3>Cheesecake de Temporada</h3>
+						<button type="button" class="add-cart" data-id="picar-cheesecake" data-name="Cheesecake de Temporada" data-price="26"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">26 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Galletas">
+					<div class="container-img">
+						<img src="img/galletas.jpg" alt="Galletas" />
+					</div>
+					<div class="content-card-product">
+						<h3>Galletas</h3>
+						<button type="button" class="add-cart" data-id="picar-galletas" data-name="Galletas" data-price="12"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">12 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Panqueques Frutos Rojos">
+					<div class="container-img">
+						<img src="img/panqueques-frutos-rojos.jpg" alt="Panqueques Frutos Rojos" />
+					</div>
+					<div class="content-card-product">
+						<h3>Panqueques Frutos Rojos</h3>
+						<button type="button" class="add-cart" data-id="picar-panqueques-fr" data-name="Panqueques Frutos Rojos" data-price="28"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">28 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Panqueques Chocolate">
+					<div class="container-img">
+						<img src="img/panqueques-chocolate.jpg" alt="Panqueques Chocolate" />
+					</div>
+					<div class="content-card-product">
+						<h3>Panqueques Chocolate</h3>
+						<button type="button" class="add-cart" data-id="picar-panqueques-choc" data-name="Panqueques Chocolate" data-price="30"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">30 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Croissant de Chocolate">
+					<div class="container-img">
+						<img src="img/croissant-chocolate.jpg" alt="Croissant de Chocolate" />
+					</div>
+					<div class="content-card-product">
+						<h3>Croissant de Chocolate</h3>
+						<button type="button" class="add-cart" data-id="picar-croisant-choc" data-name="Croissant de Chocolate" data-price="27"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">27 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Brownie">
+					<div class="container-img">
+						<img src="img/brownie.jpg" alt="Brownie" />
+					</div>
+					<div class="content-card-product">
+						<h3>Brownie</h3>
+						<button type="button" class="add-cart" data-id="picar-brownie" data-name="Brownie" data-price="15"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">15 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Brownie con Helado">
+					<div class="container-img">
+						<img src="img/brownie-helado.jpg" alt="Brownie con Helado" />
+					</div>
+					<div class="content-card-product">
+						<h3>Brownie con Helado</h3>
+						<button type="button" class="add-cart" data-id="picar-brownie-helado" data-name="Brownie con Helado" data-price="20"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">20 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Croissant de Frutos Rojos">
+					<div class="container-img">
+						<img src="img/croissant-frutos-rojos.jpg" alt="Croissant de Frutos Rojos" />
+					</div>
+					<div class="content-card-product">
+						<h3>Croissant de Frutos Rojos</h3>
+						<button type="button" class="add-cart" data-id="picar-croisan-fr" data-name="Croissant de Frutos Rojos" data-price="27"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">27 BS</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="container menu-section">
+			<h2 class="heading-1">Masitas</h2>
+			<div class="container-products">
+				<div class="card-product" data-name="Empanadas al Horno">
+					<div class="container-img">
+						<img src="img/empanadas-horno.jpg" alt="Empanadas al Horno" />
+					</div>
+					<div class="content-card-product">
+						<h3>Empanadas al Horno</h3>
+						<button type="button" class="add-cart" data-id="picar-emp-horno" data-name="Empanadas al Horno" data-price="7"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">7 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Rollo de Queso">
+					<div class="container-img">
+						<img src="img/rollo-queso.jpg" alt="Rollo de Queso" />
+					</div>
+					<div class="content-card-product">
+						<h3>Rollo de Queso</h3>
+						<button type="button" class="add-cart" data-id="picar-rollo-queso" data-name="Rollo de Queso" data-price="7"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">7 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Croissant Clásico">
+					<div class="container-img">
+						<img src="img/croissant-clasico.jpg" alt="Croissant Clásico" />
+					</div>
+					<div class="content-card-product">
+						<h3>Croissant Clásico</h3>
+						<button type="button" class="add-cart" data-id="picar-croisan-clasico" data-name="Croissant Clásico" data-price="14"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">14 BS</p>
+					</div>
+				</div>
+
+				<div class="card-product" data-name="Cuñapé">
+					<div class="container-img">
+						<img src="img/cunape.jpg" alt="Cuñapé" />
+					</div>
+					<div class="content-card-product">
+						<h3>Cuñapé</h3>
+						<button type="button" class="add-cart" data-id="picar-cunape" data-name="Cuñapé" data-price="8"><i class="fa-solid fa-basket-shopping"></i></button>
+						<p class="price">8 BS</p>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<div class="order-modal" id="orderModal">
+		<div class="order-modal-content" id="printableOrder">
+			<div class="order-modal-header no-print">
+				<h2><i class="fa-solid fa-receipt"></i> Formulario de Pedido</h2>
+				<button type="button" class="btn-close-modal" id="btnCloseModal">&times;</button>
+			</div>
+			<div class="print-only-header">
+				<h2>BARISTAS CAFETERÍA</h2>
+				<p>Comprobante de Pedido</p>
+			</div>
+			<form id="orderForm" class="order-form">
+				<div class="form-grid">
+					<div class="form-group">
+						<label for="customerName">Nombre del Cliente:</label>
+						<input type="text" id="customerName" name="customerName" placeholder="Ej. Juan Pérez" required />
+					</div>
+					<div class="form-group">
+						<label for="tableOrPhone">Mesa o Teléfono:</label>
+						<input type="text" id="tableOrPhone" name="tableOrPhone" placeholder="Ej. Mesa 4 / 70012345" required />
+					</div>
+					<div class="form-group">
+						<label for="orderType">Modalidad:</label>
+						<select id="orderType" name="orderType">
+							<option value="Consumo en local">Consumo en local</option>
+							<option value="Para llevar">Para llevar</option>
+							<option value="Delivery">Delivery</option>
+						</select>
+					</div>
+					<div class="form-group">
+						<label for="orderNotes">Notas / Sabores (Ej. Cheesecake, Extra):</label>
+						<input type="text" id="orderNotes" name="orderNotes" placeholder="Opcional..." />
+					</div>
+				</div>
+				<div class="order-items-wrapper">
+					<h3>Detalle de Productos Seleccionados</h3>
+					<table class="order-table">
+						<thead>
+							<tr>
+								<th>Producto</th>
+								<th>Precio Unit.</th>
+								<th>Cant.</th>
+								<th>Subtotal</th>
+								<th class="no-print">Quitar</th>
+							</tr>
+						</thead>
+						<tbody id="orderTableBody"></tbody>
+					</table>
+					<p class="empty-cart-msg" id="emptyCartMsg">Aún no has agregado productos a tu pedido.</p>
+				</div>
+				<div class="order-total-box">
+					<span>Total a Pagar:</span>
+					<strong id="orderTotalAmount">0 BS</strong>
+				</div>
+				<div class="order-actions no-print">
+					<button type="button" class="btn-secondary" id="btnClearCart"><i class="fa-solid fa-trash"></i> Vaciar Pedido</button>
+					<button type="button" class="btn-print" id="btnPrintOrder"><i class="fa-solid fa-print"></i> Imprimir Pedido</button>
+					<button type="submit" class="btn-submit-order"><i class="fa-solid fa-check"></i> Confirmar Pedido</button>
+				</div>
+			</form>
+		</div>
+	</div>
+
+	<footer class="footer">
+		<div class="container container-footer">
+			<div class="copyright">
+				<p>Baristas Cafetería &copy; 2026 - <a href="index.html">Volver al Inicio</a></p>
+			</div>
+		</div>
+	</footer>
+
+	<script src="app.js"></script>
+</body>
+</html>
